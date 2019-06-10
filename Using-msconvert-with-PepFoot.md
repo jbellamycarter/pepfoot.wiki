@@ -1,0 +1,9 @@
+# Windows
+
+If you are using PepFoot on Windows then you simply need to [install the ProteoWizard](http://proteowizard.sourceforge.net/download.html) application along with its dependencies. When you first use the `File Convert` button in PepFoot, you will be asked to select the location of `msconvert.exe`, which should be in your `Program Files > Proteowizard` folder. PepFoot will then convert any selected files to the `.mz5` format using our standard settings.
+
+# Linux/MacOS
+
+If you are using a Linux/MacOS system and want to convert vendor RAW files then you will need to install the Windows version of ProteoWizard with something like WINE or Docker. We recommend using the [Docker instructions](https://hub.docker.com/r/chambm/pwiz-skyline-i-agree-to-the-vendor-licenses) given by the ProteoWizard developers. You can then use a custom shell script to correctly parse `msconvert` settings, an example script is found [here](https://gist.github.com/jbellamycarter/74f59c1c16efb310a5c7adf337c80a3c). You will need to give this file executable properties, `chmod +x docker-msconvert.sh`. When you first use the `File Convert` button in PepFoot, you wil be asked to select the location of this file. ***Note: PepFoot will only process this script correctly if it is launched from a terminal***
+
+To use this script outside of PepFoot, add it to your local bin `/usr/local/bin/` (`cp ./docker-mscovert.sh /usr/local/bin/msconvert`) and run it with [standard arguments](http://proteowizard.sourceforge.net/tools/msconvert.html), e.g. `msconvert data.RAW --zlib --filter "zeroSamples removeExtra" --mz5`. This script may also function with other software dependent on `msconvert`
