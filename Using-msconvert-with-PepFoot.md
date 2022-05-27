@@ -21,7 +21,7 @@ After updating your local copy of Proteowizard (and `msconvert`), you will need 
 2. Go to your local user app settings directory, `C:\Users\%USERPROFILE%\AppData\Roaming\pepFoot` (either copy this directly into your Windows Explorer address bar or replace %USERPROFILE% with your user name) 
 3. Open the `pepFoot.ini` file with a text editor.
 4. Under the `[General]` heading, look for the line beginning with **`pwiz`** and delete this line.
-   * For example, mine say `pwiz=C:/Program Files/ProteoWizard/ProteoWizard 3.0.20310.42ec66a95/msconvert.exe`
+   * For example, mine says `pwiz=C:/Program Files/ProteoWizard/ProteoWizard 3.0.20310.42ec66a95/msconvert.exe`
 5. Save and close the file.
 6. Open PepFoot and follow the instructions [above](#Windows)
 
@@ -30,6 +30,6 @@ After updating your local copy of Proteowizard (and `msconvert`), you will need 
 2. Go to your local user app settings directory, `~/.config/pepFoot` (either copy this directly into your Windows Explorer address bar or replace %USERPROFILE% with your user name) 
 3. Open the `pepFoot.ini` file with a text editor.
 4. Under the `[General]` heading, look for the line beginning with **`pwiz`** and delete this line.
-   * For example, mine say `pwiz=~/.local/bin/docker-mscovert.sh`
+   * For example, mine says `pwiz=~/.local/bin/docker-mscovert.sh`
 5. Save and close the file.
 6. Open PepFoot and follow the instructions [above](#Linux-and-MacOS)
